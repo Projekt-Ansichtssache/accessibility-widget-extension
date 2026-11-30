@@ -1,3 +1,5 @@
+# This project is now maintained under [accessibility-widget/extension](https://github.com/Projekt-Ansichtssache/accessibility-widget/blob/main/extension).
+
 # Accessibility Widget Extension
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/kffkafdmlcmmiefggbniofjmlkoiplkm?utm_source=item-share-cb), [Firefox Browser Add-Ons](https://addons.mozilla.org/de/firefox/addon/accessibility-widget-by-p-a/)
